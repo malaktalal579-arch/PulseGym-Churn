@@ -1,0 +1,15 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook and editor scratch
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Temporary files
+scratch/
+*.tmp
+*.log
